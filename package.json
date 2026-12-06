@@ -1,0 +1,19 @@
+{
+  "name": "tool-wchisp",
+  "version": "0.30.261206",
+  "description": "WCH ISP Tool in Rust. Community-PIO-CH32V build of a pinned upstream commit, with Intel macOS.",
+  "keywords": [
+    "tools",
+    "uploader",
+    "risc-v"
+  ],
+  "homepage": "https://github.com/ch32-rs/wchisp",
+  "license": "GPL-2.0-only",
+  "system": [
+    "linux_aarch64"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Community-PIO-CH32V/wchisp"
+  }
+}
