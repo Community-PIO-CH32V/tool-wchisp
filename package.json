@@ -1,7 +1,7 @@
 {
   "name": "tool-wchisp",
-  "version": "0.30.261211",
-  "description": "WCH ISP Tool in Rust. Community-PIO-CH32V build of a pinned upstream commit, with Intel macOS and the config rom-ram-split command (code flash/SRAM split).",
+  "version": "0.30.261212",
+  "description": "WCH ISP Tool in Rust. Community-PIO-CH32V build of a pinned upstream commit, with Intel macOS, the config rom-ram-split command (code flash/SRAM split), config set and the datasheet config defaults of the CH58x and CH570/CH572.",
   "keywords": [
     "tools",
     "uploader",
